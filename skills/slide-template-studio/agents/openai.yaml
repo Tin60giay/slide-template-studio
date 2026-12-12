@@ -1,0 +1,4 @@
+interface:
+  display_name: "Slide Template Studio"
+  short_description: "Tạo PowerPoint theo mẫu, video và sticker đồng bộ"
+  default_prompt: "Dùng $slide-template-studio tạo PowerPoint từ nội dung và mẫu mình gửi, tham khảo video nếu có và tạo lại sticker theo chủ đề."

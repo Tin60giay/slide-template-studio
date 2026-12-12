@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env*
+*.ppt*
+*.potx
+*.pdf
+*.mp4
+*.mov
+*.avi
+*.zip
+.DS_Store
+Thumbs.db
+work/
